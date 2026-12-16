@@ -1,6 +1,6 @@
 {
   "name": "node",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "a backend using node",
   "main": "index.js",
   "type": "module",
@@ -28,6 +28,7 @@
     "dotenv": "^17.2.4",
     "express": "^5.2.1",
     "express-rate-limit": "^8.5.1",
+    "helmet": "^9.0.0",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.1.6",
     "mongoose-aggregate-paginate-v2": "^1.1.4",
